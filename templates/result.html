@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Report Card</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 500px;
+            background: #fff;
+            margin: 50px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .student-name {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4facfe;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .summary {
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .grade {
+            font-size: 20px;
+            font-weight: bold;
+            color: #4facfe;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            background: #4facfe;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .btn:hover {
+            background: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Report Card</h2>
+
+    <div class="student-name">
+        Name: <b>{{ name }}</b>
+    </div>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Maths</td>
+            <td>{{ maths }}</td>
+        </tr>
+        <tr>
+            <td>Science</td>
+            <td>{{ science }}</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>{{ english }}</td>
+        </tr>
+        <tr>
+            <td>Computer</td>
+            <td>{{ computer }}</td>
+        </tr>
+    </table>
+
+    <div class="summary">
+        <p><b>Total Marks:</b> {{ total }}</p>
+        <p><b>Average:</b> {{ average }}</p>
+        <p class="grade">Grade: {{ grade }}</p>
+    </div>
+
+    <a href="/" class="btn">Back to Home</a>
+</div>
+
+</body>
+</html>
